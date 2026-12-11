@@ -1,0 +1,7 @@
+[browser]
+# don't send usage statistics to Streamlit
+gatherUsageStats = false
+
+[server]
+# skip the first-run email prompt; open the printed URL (http://localhost:8501) yourself
+headless = true

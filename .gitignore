@@ -1,0 +1,8 @@
+# generated - rebuild with `python -m gridsense.pipeline`
+data/
+models/
+reports/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
