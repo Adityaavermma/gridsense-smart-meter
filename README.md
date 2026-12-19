@@ -30,10 +30,7 @@ then read the code in the order of section 3.
 10. [Results from this code](#10-results-from-this-code)
 11. [Reproducibility](#11-reproducibility)
 12. [The Streamlit dashboard](#12-the-streamlit-dashboard)
-13. [Exercises](#13-exercises)
-14. [Interview questions](#14-interview-questions)
-15. [Explaining the project in 60 seconds](#15-explaining-the-project-in-60-seconds)
-16. [Honest notes](#16-honest-notes)
+
 
 ---
 
